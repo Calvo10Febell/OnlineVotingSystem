@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "105881298476",
+    "project_id": "onlinevotingsystem-2025",
+    "storage_bucket": "onlinevotingsystem-2025.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:105881298476:android:4c41d753cfc4f46d90d389",
+        "android_client_info": {
+          "package_name": "com.example.onlinevotingsystem"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA2T9UiRaaXvf8PQ7CRK1E3_Pi22i5F24E"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
